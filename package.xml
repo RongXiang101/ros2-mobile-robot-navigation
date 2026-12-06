@@ -10,7 +10,7 @@
     Built on the Articulated Robotics articubot_one base by Josh Newans.
   </description>
   <maintainer email="RongXiang101@163.com">RongXiang101</maintainer>
-  <author email="josh.newans@gmail.com">Josh Newans</author>
+  <author>Josh Newans</author>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

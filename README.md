@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md)
 
+Project maintainer [RongXiang101](https://github.com/RongXiang101)
+
 A differential-drive robot integrates planar state estimation, SLAM, localization, path planning, and autonomous exploration in ROS 2 Humble and Gazebo Fortress. It can explore using a live map or patrol fixed waypoints on a saved map.
 
 | Technical area | Work in this project |
