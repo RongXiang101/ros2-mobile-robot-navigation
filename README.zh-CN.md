@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+项目维护者 [RongXiang101](https://github.com/RongXiang101)
+
 本项目在 ROS 2 Humble 和 Gazebo Fortress 中集成差速移动机器人的平面状态估计、SLAM、定位、路径规划和自主探索。机器人可利用实时地图探索未知区域，也可加载已有地图并按航点巡航。
 
 | 技术方向 | 本项目的工作 |
